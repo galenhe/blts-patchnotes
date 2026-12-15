@@ -17,6 +17,21 @@
 
 window.PATCH_NOTES = [
   {
+    version: "0.9.48",
+    date: "2026-12-14",
+    title: "Polished Plunder",
+    notes: [
+      { tag: "Improved", text: "The SHOP's had a proper refit, Cap'n! Every card's got rounded corners, its rarity glowin' behind the art, and writin' ye can actually read without a spyglass. Awk!" },
+      { tag: "Improved", text: "The Golden Bundle shows the REAL golden ship now -- yer own hull dipped in gold -- sat right beside the Shark, 'stead of a plain gold block where a ship oughta be." },
+      { tag: "New", text: "Gold packs show what ye're gettin': a few coins, a stack, or a whole heap -- and the bigger packs tell ye how much extra ye get for yer doubloons. Squawk!" },
+      { tag: "New", text: "Flip through every ship design right in the preview with the new arrows. No more closin' and openin' to compare paint jobs." },
+      { tag: "Improved", text: "Whatever ye've got equipped wears a gold frame and a green tick 'stead of turnin' the whole card green, and EQUIP buttons be a calm blue now -- the old red looked like a warnin'." },
+      { tag: "Improved", text: "Each section tells ye how many ye own, empty captain slots tease what's comin' next, and the cards pop in when ye open the shop or switch tabs." },
+      { tag: "Fixed", text: "The Shark used to sit on top of his own name in the preview. He floats proper in the middle now. Awk!" },
+      { tag: "Fixed", text: "Tap a captain ye can't afford and yer gold flashes red to tell ye why -- afore, nothin' happened at all." },
+    ],
+  },
+  {
     version: "0.9.47",
     date: "2026-12-14",
     title: "Here Be Monsters",
