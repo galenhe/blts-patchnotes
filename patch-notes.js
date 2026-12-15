@@ -17,6 +17,21 @@
 
 window.PATCH_NOTES = [
   {
+    version: "0.9.47",
+    date: "2026-12-14",
+    title: "Here Be Monsters",
+    notes: [
+      { tag: "New", text: "A brand new chart o' the seas, Cap'n! Every one o' the ten waters on the LEVELS map be its own little world now -- docks, bridges, sandbars, storms, reefs, ice and fire -- with yer route laid out as a rope bridge o' barrel-lid stops, treasure chests along the way, and yer own face pinned where ye stand. Awk!" },
+      { tag: "New", text: "Every region ends at a BOSS LAIR. The last stop sits atop the trail on its own island, marked with a horned skull in a ring o' red spikes that turns and throbs while the beast waits for ye. Squawk!" },
+      { tag: "New", text: "And the beast itself looms behind it -- a black shape with a red glare at its back 'til ye beat it. Win the fight and it shows its true colours, and the seal turns to gold." },
+      { tag: "Improved", text: "Tidied the waters so yer stops are easy to read on a small spyglass: the pier no longer runs off the edge o' the chart, the bridge planks stopped lookin' like a chequerboard, and the floatin' barrels and rocks moved off yer path." },
+      { tag: "Fixed", text: "Jump just as ye reached a boss and ye'd fight the whole battle hangin' in mid-air. Ye land on the deck proper now. Awk!" },
+      { tag: "Fixed", text: "Comin' back from the dead in a boss fight could leave ye stuck with nothin' to shoot, and a revive near the end could skip the gate-keepers or drop the big wall o' monsters on ye again. All squared away." },
+      { tag: "Improved", text: "When a boss speaks, ye see the REAL boss in a proper frame now -- and it's BARBAROSSA, with all his letters. He were mighty touchy about that." },
+      { tag: "Improved", text: "Cleared the PWR number off the top o' yer screen. Yer fleet does the shootin' these days, so it were only clutter." },
+    ],
+  },
+  {
     version: "0.9.46",
     date: "2026-10-17",
     title: "Know Your Crew",
